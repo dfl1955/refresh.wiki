@@ -1,5 +1,7 @@
 # Welcome to the refresh wiki!
 
+This is a script for use with macports on a Mac.
+
 refresh is a macports manager
 
 This program runs a macports selfupdate and upgrade outdated and uninstall inactive.
